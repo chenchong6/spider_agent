@@ -1,0 +1,62 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  🔧 MCP 配置 - 方法 B（全局安装）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【第 1 步】在 Cursor 终端中运行：
+
+npm install -g chrome-devtools-mcp
+
+⏳ 等待安装完成（约 30 秒 - 1 分钟）
+✅ 看到 "added X packages" 说明成功
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【第 2 步】修改 settings.json
+
+Ctrl + , → 搜索 "json" → "Open User Settings (JSON)"
+
+把你的配置改成这样：
+
+{
+    "window.commandCenter": true,
+    "explorer.confirmDelete": false,
+    "mcpServers": {
+        "chrome-devtools": {
+          "command": "chrome-devtools-mcp",
+          "args": ["--headless"]
+        }
+    },
+    "launch": {
+        "configurations": [],
+        "compounds": []
+    }
+}
+
+⚠️ 注意：
+• 把 "command": "npx" 改成 "command": "chrome-devtools-mcp"
+• 把 args 改成 ["--headless"]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【第 3 步】保存文件
+
+Ctrl + S
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【第 4 步】完全关闭并重启 Cursor
+
+1. 关闭所有窗口
+2. Alt + F4 完全退出
+3. 等待 5 秒
+4. 重新打开 Cursor
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【第 5 步】验证
+
+回到 AI 对话，输入：
+
+"已完成方法 B，测试 MCP"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
