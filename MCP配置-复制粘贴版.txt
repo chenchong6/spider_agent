@@ -1,0 +1,87 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  MCP 配置 - 跟着这 5 步做就行（2分钟）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【第 1 步】按快捷键
+  Windows/Linux: 按 Ctrl + ,
+  Mac:          按 Cmd + ,
+
+【第 2 步】在设置搜索框输入
+  json
+
+【第 3 步】点击
+  "Preferences: Open User Settings (JSON)"
+  
+  或者点击
+  "Edit in settings.json"
+
+【第 4 步】复制下面这段内容（从 { 到 } 全选复制）
+
+━━━━━━━━━━━━━━ 复制这段 ━━━━━━━━━━━━━━━━
+
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--headless"]
+    }
+  }
+}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【粘贴规则】
+  • 如果 settings.json 是空的 → 直接粘贴
+  • 如果已经有内容 → 看下面例子
+
+【例子 - 已有内容的情况】
+
+假设你的文件是这样：
+{
+  "editor.fontSize": 14
+}
+
+改成这样（在 14 后面加逗号，然后添加 mcpServers）：
+{
+  "editor.fontSize": 14,
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest", "--headless"]
+    }
+  }
+}
+
+【第 5 步】保存文件
+  Windows/Linux: Ctrl + S
+  Mac:          Cmd + S
+
+【第 6 步】重启 Cursor（重要！）
+  
+  ⚠️  不是"重新加载窗口"，是完全关闭再打开！
+  
+  Windows: 
+    1. 关闭所有窗口
+    2. 按 Alt + F4 退出
+    3. 重新打开 Cursor
+  
+  Mac:
+    1. 关闭所有窗口
+    2. 按 Cmd + Q 退出
+    3. 重新打开 Cursor
+  
+  Linux:
+    1. File → Quit
+    2. 重新打开 Cursor
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+【完成后】
+
+回到 AI 对话，输入：
+
+  "已完成 MCP 配置，测试浏览器功能"
+
+我会验证配置是否成功！
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
